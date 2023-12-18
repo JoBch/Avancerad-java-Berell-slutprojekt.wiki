@@ -1,6 +1,6 @@
 As this game is a work in progress there will be more features coming. This is what the team is working on. 
 
-_## UPCOMING_
+_UPCOMING_
 
 * Player vs Player, play against your bet friends, see who knows the most
 * Audio effects
