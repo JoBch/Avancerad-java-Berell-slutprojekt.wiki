@@ -1,3 +1,5 @@
-API https://opentdb.com/ for questions
+API https://opentdb.com/
 
-Authors of application: Joel Bech and Andreas Jabrell
+Authors: Joel Bech and Andreas Jabrell
+
+© Berell Studios 2023
