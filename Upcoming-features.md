@@ -5,5 +5,4 @@ _UPCOMING_
 * Player vs Player, play against your bet friends, see who knows the most
 * Audio effects
 * Online version, play against your friends FROM THE COMFORT OF YOUR HOME
-* High-score will be saved, see who is the best AND QUICKEST at Trivia
-* Your time played will be saved to your high-score
+* Your average answer time will be saved to your high-score
